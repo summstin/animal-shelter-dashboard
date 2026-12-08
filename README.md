@@ -37,7 +37,7 @@ Python dashboard (PyMongo, Dash, MongoDB) for browsing and filtering Austin Anim
 - `test_auth.py`: authentication connection test
 - `Milestone4_Evidence.ipynb`: notebook showing the tests, benchmark and authentication results
 - `authentication.PNG`: screenshot of the authentication test result
-- `docs/CS-499_Milestone_Four_Narrative.pdf`: Milestone Four narrative (artifact description, justification, outcome coverage and reflection)
+- `docs/CS-499_Milestone_Four_Narrative_Revision.pdf`: Milestone Four narrative (artifact description, justification, outcome coverage and reflection)
 
 ## Run it
 
