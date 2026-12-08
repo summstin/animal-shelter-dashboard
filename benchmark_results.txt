@@ -1,0 +1,11 @@
+Documents in collection: 10000
+Repetitions per timing: 30 (1 warm-up run discarded)
+
+Profile   Plan         Returned    Keys    Docs   Mean ms  Median ms
+--------------------------------------------------------------------
+water     COLLSCAN           17       0   10000      4.34       4.31
+water     IXSCAN             17      22      17      0.44       0.43
+mountain  COLLSCAN            5       0   10000      4.05       3.99
+mountain  IXSCAN              5      15       5      0.34       0.33
+disaster  COLLSCAN            4       0   10000      4.17       4.05
+disaster  IXSCAN              4      12       4      0.33       0.31
